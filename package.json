@@ -1,0 +1,14 @@
+{
+  "name": "indiamart-justdial-lead-webhook",
+  "version": "1.0.0",
+  "description": "Receive IndiaMART and JustDial leads on your own webhook and forward each one to your CRM, once.",
+  "type": "module",
+  "main": "receiver.mjs",
+  "scripts": { "start": "node receiver.mjs", "test": "node --test \"test/*.test.mjs\"" },
+  "engines": { "node": ">=22.13" },
+  "keywords": ["indiamart", "justdial", "leads", "webhook", "crm", "india"],
+  "homepage": "https://workflowdecoded.in/indiamart-justdial-lead-api.html",
+  "repository": { "type": "git", "url": "git+https://github.com/workflowdecoded/indiamart-justdial-lead-webhook.git" },
+  "license": "MIT",
+  "private": true
+}

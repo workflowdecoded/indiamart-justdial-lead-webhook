@@ -1,0 +1,28 @@
+{
+  "CODE": 200,
+  "STATUS": "SUCCESS",
+  "RESPONSE": {
+    "UNIQUE_QUERY_ID": "621654886",
+    "QUERY_TYPE": "W",
+    "QUERY_TIME": "2026-12-22 14:05:09",
+    "SENDER_NAME": "Test Buyer",
+    "SENDER_MOBILE": "+91-9999999999",
+    "SENDER_MOBILE_ALT": null,
+    "SENDER_PHONE": null,
+    "SENDER_PHONE_ALT": null,
+    "SENDER_EMAIL": "buyer@example.com",
+    "SENDER_EMAIL_ALT": null,
+    "SENDER_COMPANY": "Example Industries",
+    "SENDER_ADDRESS": "Phase 2, Noida, Uttar Pradesh, 201305",
+    "SENDER_CITY": "Noida",
+    "SENDER_STATE": "Uttar Pradesh",
+    "SENDER_PINCODE": "201305",
+    "SENDER_COUNTRY_ISO": "IN",
+    "SUBJECT": "Requirement for Hydraulic Pallet Truck",
+    "QUERY_PRODUCT_NAME": "Hydraulic Pallet Truck",
+    "QUERY_MCAT_NAME": "Pallet Trucks",
+    "QUERY_MESSAGE": "I need this<br>Quantity: 2",
+    "CALL_DURATION": null,
+    "RECEIVER_MOBILE": null
+  }
+}

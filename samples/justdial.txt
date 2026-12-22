@@ -1,0 +1,1 @@
+leadid=JD1001&leadtype=category&prefix=Mr&name=Test%20Buyer&mobile=9999999999&phone=&email=buyer@example.com&date=2026-12-22&time=14:05:09&category=Pallet%20Truck%20Dealers&city=Noida&area=Sector%2063&brancharea=&pincode=201301&branchpin=&company=&dncmobile=0&dncphone=0
