@@ -13,6 +13,10 @@ It's one file, [`receiver.mjs`](receiver.mjs). It needs Node.js 22.13 or newer a
 
 **The guide:** [IndiaMART and JustDial lead API: setup, fields and sample code](https://workflowdecoded.in/indiamart-justdial-lead-api.html) covers how to turn on the Push API, what to ask JustDial for, every field, and the limits.
 
+## No server? Use a Google Sheet
+
+[`google-sheets/`](google-sheets) has a script that brings new IndiaMART leads into a Google Sheet every 10 minutes, with a WhatsApp link in each row. Paste it, enter your key, done. [The guide](https://workflowdecoded.in/indiamart-leads-to-google-sheets.html) shows each step.
+
 ## Run it
 
 ```bash
